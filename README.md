@@ -1,8 +1,5 @@
 ## Hi, I'm Paria 👋
 
-<!--
-# Hi, I'm Paria 👋
-
 I'm a **Frontend Engineer** with nearly 4 years of professional experience building modern, scalable, and user-focused web applications.
 
 My main focus is on developing reliable and maintainable frontend applications using React and TypeScript. Throughout my professional journey, I've had the opportunity to work on complex enterprise-level products, where I've gained hands-on experience in building data-intensive interfaces, handling real-time updates, and improving application performance.
@@ -47,12 +44,6 @@ I enjoy solving challenging frontend problems, writing clean and maintainable co
 - Data-intensive interfaces and complex enterprise applications
 - Responsive design and user experience
 
-### 🌱 Currently Learning
-
-- Node.js and Express.js
-- Backend development and API architecture
-- Docker and containerization
-- Networking and infrastructure fundamentals
 
 ### 🤝 Connect With Me
 
@@ -63,4 +54,4 @@ I enjoy solving challenging frontend problems, writing clean and maintainable co
 ---
 
 ⭐ Thanks for visiting my profile!
--->
+
